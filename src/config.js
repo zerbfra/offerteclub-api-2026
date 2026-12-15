@@ -78,6 +78,9 @@ const config = {
   cms: {
     adminToken: process.env.CMS_ADMIN_TOKEN,
   },
+  posts: {
+    readToken: process.env.POSTS_READ_TOKEN,
+  },
   datocms: {
     apiToken: process.env.DATOCMS_API_TOKEN,
     endpoint: process.env.DATOCMS_ENDPOINT || "https://graphql.datocms.com/",
